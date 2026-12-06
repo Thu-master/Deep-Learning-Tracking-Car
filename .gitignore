@@ -1,0 +1,11 @@
+# Datasets
+/DETRAC-Images/
+/DETRAC-Test-Annotations-XML/
+/DETRAC-Train-Annotations-XML/
+
+# Dataset toolkit (nếu không muốn upload)
+/DETRAC-MOT-toolkit/
+
+
+/DETRAC-*/
+/ua-detrac-orig.zip
